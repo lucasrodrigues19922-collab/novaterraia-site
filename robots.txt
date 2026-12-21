@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.novaterraia.com.br/sitemap.xml
