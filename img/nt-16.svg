@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <rect width="800" height="1000" fill="#F2F0EB"/>
+  <circle cx="648" cy="150" r="210" fill="#E7DFCF"/>
+  <circle cx="110" cy="880" r="170" fill="#E7DFCF"/>
+  <!-- telefone -->
+  <rect x="215" y="90" width="370" height="820" rx="48" fill="#141414"/>
+  <rect x="233" y="108" width="334" height="784" rx="34" fill="#ECE7DA"/>
+  <rect x="233" y="108" width="334" height="104" rx="34" fill="#2F4A3A"/>
+  <rect x="233" y="178" width="334" height="34" fill="#2F4A3A"/>
+  <circle cx="292" cy="160" r="26" fill="#D9653B"/>
+  <path d="M280 160 a12 12 0 1 1 12 12 M280 172 l-4 12 l13 -6" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="334" y="140" width="140" height="15" rx="7.5" fill="#F2F0EB"/>
+  <rect x="334" y="166" width="92" height="11" rx="5.5" fill="#8FA696"/>
+  <circle cx="334" cy="171" r="0" fill="none"/>
+  <!-- conversa -->
+  <g>
+    <path d="M262 262 h196 a20 20 0 0 1 20 20 v44 a20 20 0 0 1 -20 20 h-168 l-28 26 v-26 a20 20 0 0 1 -20 -20 v-44 a20 20 0 0 1 20 -20 Z" fill="#FFFFFF"/>
+    <rect x="286" y="288" width="150" height="12" rx="6" fill="#9A968C"/>
+    <rect x="286" y="312" width="104" height="12" rx="6" fill="#C4BFB2"/>
+  </g>
+  <g>
+    <path d="M538 398 h-196 a20 20 0 0 0 -20 20 v44 a20 20 0 0 0 20 20 h168 l28 26 v-26 a20 20 0 0 0 20 -20 v-44 a20 20 0 0 0 -20 -20 Z" fill="#2F4A3A"/>
+    <rect x="366" y="424" width="148" height="12" rx="6" fill="#D8E2D9"/>
+    <rect x="366" y="448" width="96" height="12" rx="6" fill="#8FA696"/>
+  </g>
+  <g>
+    <path d="M262 540 h150 a20 20 0 0 1 20 20 v34 a20 20 0 0 1 -20 20 h-122 l-28 26 v-26 a20 20 0 0 1 -20 -20 v-34 a20 20 0 0 1 20 -20 Z" fill="#FFFFFF"/>
+    <circle cx="300" cy="577" r="9" fill="#D9653B"/>
+    <circle cx="336" cy="577" r="9" fill="#D9653B" opacity="0.65"/>
+    <circle cx="372" cy="577" r="9" fill="#D9653B" opacity="0.35"/>
+  </g>
+  <!-- pedido fechado -->
+  <g>
+    <rect x="322" y="676" width="216" height="96" rx="18" fill="#FFFFFF"/>
+    <circle cx="368" cy="724" r="24" fill="#D9653B"/>
+    <path d="M356 724 l9 9 l16 -17" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="408" y="700" width="104" height="13" rx="6.5" fill="#141414"/>
+    <rect x="408" y="728" width="76" height="11" rx="5.5" fill="#B9B4A8"/>
+  </g>
+  <rect x="262" y="816" width="236" height="46" rx="23" fill="#FFFFFF"/>
+  <circle cx="528" cy="839" r="23" fill="#2F4A3A"/>
+  <path d="M518 839 h18 M529 829 l10 10 l-10 10" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- selo 24h -->
+  <g>
+    <circle cx="612" cy="742" r="86" fill="#D9653B"/>
+    <circle cx="612" cy="742" r="86" fill="none" stroke="#F2F0EB" stroke-width="6"/>
+    <circle cx="612" cy="742" r="52" fill="none" stroke="#FFFFFF" stroke-width="7"/>
+    <path d="M612 712 v32 l22 14" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
